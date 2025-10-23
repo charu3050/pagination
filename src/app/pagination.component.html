@@ -1,0 +1,14 @@
+<p>Pagination works</p>
+<button (click)="onPrev()">Prev</button>
+
+<button
+  type="button"
+  *ngFor="let page of totalPages"
+  (click)="onPageSelect(page-1)"
+>
+  {{ page }}
+</button>
+
+<button (click)="onNext()">
+  Next
+</button>
